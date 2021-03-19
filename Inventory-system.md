@@ -60,16 +60,16 @@ Debugging inventory
 * `CLOTHING`: an array of string containing keywords that the framework will detect as clothing/armor so they're equippable in the clothing/armor slot.
 
 ### Functions
-* `capitalize(String)`: capitalizes the first letter in a given string. Used for formatting item names when they're returned to the player.
-* `findItemInInventory(String)`: searches for an item in inventory, and returns it if found.
-* `addToInventory(String, Integer)`: adds given number of a given item to inventory. Modifies INV entry of player's WI.
-* `removeFromInventory(String, Integer)`: removes given number of a given item from inventory. Modifies INV entry of player's WI.
+* `capitalize(itemName: String)`: capitalizes the first letter in a given string. Used for formatting item names when they're returned to the player.
+* `findItemInInventory(itemName: String)`: searches for an item in inventory, and returns it if found.
+* `addToInventory(itemName: String, itemQuantity: Integer)`: adds given number of a given item to inventory. Modifies INV entry of player's WI.
+* `removeFromInventory(itemName: String, itemQuantity: Integer)`: removes given number of a given item from inventory. Modifies INV entry of player's WI.
 * `checkInventory()`: checks what's inside the inventory, and returns the items found. Returns equipped items as well.
 * `getInventory()`: returns inventory array. Also checks if it's defined. If it's not, initializes the inventory with an empty array.
-* `equipItem(String)`: equips given item. If the item is not equippable or the player doesn't have the required item in inventory, returns a message. Modifies WORN entry of player's WI.
+* `equipItem(itemName: String)`: equips given item. If the item is not equippable or the player doesn't have the required item in inventory, returns a message. Modifies WORN entry of player's WI.
 * `debugInventory()`: if player's WI index is lost, this function finds it again and modifies it according to the currently owned and equipped items.
 * `updateInventory()`: function called by `removeFromInventory()` and `addToInventory()` to modify the INV entry of player's WI.
-* `getType(String)`: checks item name against `WEAPON` and `CLOTHING` arrays to see if the given item is equippable.
+* `getType(itemName: String)`: checks item name against `WEAPON` and `CLOTHING` arrays to see if the given item is equippable.
 
 ### Debugging
 I added `console.log()` to every function start and end, so you may track what's happening exactly. If you run into issues, open up the scripting screen from AID's UI and debug the script using the logs. I reiterate that if you can't manage to make it work, you can ping me on Discord or just open a new issue here. Log example:
