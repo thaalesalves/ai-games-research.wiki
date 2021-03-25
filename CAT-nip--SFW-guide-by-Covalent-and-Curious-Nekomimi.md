@@ -48,24 +48,24 @@ Take the word “railroad” for example. Without a leading space, the AI interp
 Square brackets `[ ]` should always be used to encapsulate all entries in Memory, Author’s Note, and World Info to prevent format leaks. This is true even if not using a format as the prose (writing style) you enter can leak into the AI’s outputs.
 
 ### Angle Brackets `< >`
-_The CAT<nip> format uses angle brackets to indicate to the AI that a specific word or collection of elements must be interpreted as literally as possible, with minimal creativity._
+_The CAT&lt;nip&gt; format uses angle brackets to indicate to the AI that a specific word or collection of elements must be interpreted as literally as possible, with minimal creativity._
 
 Angle brackets `< >` are used to emphasize that a particular word or statement is strongly preferred. Testing the accuracy of words encapsulated in `< >` showed a +90% retention rate (AI used the wording as-is), versus using parentheses `( )`, which showed a retention rate of only around 60%. It is key to maintain proper encapsulation. Every format will leak if there are an unequal number of `< >` or `{ }` or `[ ]`. If you’re getting text in your output that looks like format, check that the opening and closing brackets are balanced.
 
 ### Triple Bar `≡`
-_The CAT<nip> format uses a triple bar `≡` to indicate that two or more elements should be considered identical._
+_The CAT&lt;nip&gt; format uses a triple bar `≡` to indicate that two or more elements should be considered identical._
 
 The triple bar sign `≡` denotes “identical to” in mathematics and is much stronger than the equals sign `=` or a colon `:` when making associations. At first I used `< >` or `:` for associations like `age<21>`. Further testing revealed that that statements like `< age≡ 21>` are far more reliable.
 
 Credits: [Zaltys](https://discord.com/channels/653773513857171475/760367080808644608/778174708263813120) for suggesting `≡` as a potential replacement for `:` and `=`.
 
 ### Forward Slash `/`
-_The CAT<nip> format uses a forward slash `/` to indicate a weak transitive relationship between two or more elements, much like a comma._
+_The CAT&lt;nip&gt; format uses a forward slash `/` to indicate a weak transitive relationship between two or more elements, much like a comma._
 
 The forward slash `/` denotes a weak relationship or list divider, e.g. `< happy/ insane>` can be interpreted by the AI as either happy or insane or both happy and insane. There are instances this is useful and `/` can be used to reliably string together at least three elements. Going beyond three associated elements yields reduced accuracy.
 
 ### Ampersand `&` and Double Ampersand `&&`
-_The CAT<nip> format uses an ampersand `&` or, rarely, a double ampersand `&&`, to indicate a very strong relationship between two or more elements._
+_The CAT&lt;nip&gt; format uses an ampersand `&` or, rarely, a double ampersand `&&`, to indicate a very strong relationship between two or more elements._
 
 The ampersand `&` and double ampersand `&&` denote that two items are strongly related. This means, if you were to put the words/items in a sentence, they should generally make sense with an `AND` between them.
 
@@ -74,10 +74,10 @@ For example, `< happy& insane>` is almost always interpreted as being *both* _ha
 As with the forward slash, then it comes to refinement, `&` and `&&` and be strung together reliably for up to three items, e.g. `< happy& insane& tired>` with anything more becoming less reliable.
 
 ### Colon `:`
-_The CAT<nip> format uses a colon `:` to indicate the start of an entry following a label._
+_The CAT&lt;nip&gt; format uses a colon `:` to indicate the start of an entry following a label._
 
 ### Period `.`
-_The CAT<nip> format uses a period `.` to indicate the end of an entry._
+_The CAT&lt;nip&gt; format uses a period `.` to indicate the end of an entry._
 
 ## Putting It All Together
 _Now for the fun part! Let’s create a character._
@@ -88,7 +88,7 @@ _Now for the fun part! Let’s create a character._
 
 But what does it all mean!?
 
-**Ah! Now we see an advantage of CAT<nip> over other formats that only indicate the character at the start of the “character sheet”.** Labeling each entry with the character’s name significantly reduces the AI’s confusion over which attributes go with which character, a frustration I’ve had with other formats. So `Lily summary:` means that this is the summary attribute of the character Lily.
+**Ah! Now we see an advantage of CAT&lt;nip&gt; over other formats that only indicate the character at the start of the “character sheet”.** Labeling each entry with the character’s name significantly reduces the AI’s confusion over which attributes go with which character, a frustration I’ve had with other formats. So `Lily summary:` means that this is the summary attribute of the character Lily.
 
 Okay, so what about `< full name≡ Lily Ellison>`?
 
@@ -121,7 +121,7 @@ Altogether `Lily summary:< full name≡ Lily Ellison>` translates to a character
     you relationships:< sister≡ Lily>/< mother≡ Camilla>/< father≡ Gordon>.]
 ```
  
-**Added by Covalent & javaman:** _CAT<nip> can also be used to describe a variety of exotic or non-humanoid characters. Go wild!_
+**Added by Covalent & javaman:** _CAT&lt;nip&gt; can also be used to describe a variety of exotic or non-humanoid characters. Go wild!_
  
 ```
 [ Olra description:< solar dragon/ old archdragon>/< female>/< age≡ three millennia>/< sun goddess>.
@@ -149,7 +149,7 @@ Altogether `Lily summary:< full name≡ Lily Ellison>` translates to a character
 ```
 
 ### Locations
-**Added by javaman:** These examples are from my Elder Scrolls scenario. The original CAT<nip> guide doesn't have examples on locations, so I did my own testing, and had great results.
+**Added by javaman:** These examples are from my Elder Scrolls scenario. The original CAT&lt;nip&gt; guide doesn't have examples on locations, so I did my own testing, and had great results.
 
 ```
 [ Whiterun description:< city state in eastern skyrim>/< hold≡ Whiterun>/< kingdom≡ eastern skyrim>.
@@ -201,6 +201,6 @@ WIP
 Why ordering matters, nested expressions, etc… Coming soon!
 
 # Disclaimer
-Abstract concepts can work in CAT<nip>, for example giving a single character multiple bodies (think Cerberus from Helltaker), but unless referenced by the player with context clues, it is unlikely the AI will reference those extra bodies correctly or with an acceptable level of frequency. Such abstract ideas require testing and hours of manipulation and token testing depending on each case and are not guaranteed, with any format yet extant, to have much success. It is often less aggravating, and a more efficient use of time, to make such references during the course of play and guide the AI on a case-by-case basis.
+Abstract concepts can work in CAT&lt;nip&gt;, for example giving a single character multiple bodies (think Cerberus from Helltaker), but unless referenced by the player with context clues, it is unlikely the AI will reference those extra bodies correctly or with an acceptable level of frequency. Such abstract ideas require testing and hours of manipulation and token testing depending on each case and are not guaranteed, with any format yet extant, to have much success. It is often less aggravating, and a more efficient use of time, to make such references during the course of play and guide the AI on a case-by-case basis.
 
 Garbage in garbage out. If the inputs you’re giving the AI are logically incomprehensible, poorly formatted, grammatical atrocities, don’t expect ANY format to help you.
