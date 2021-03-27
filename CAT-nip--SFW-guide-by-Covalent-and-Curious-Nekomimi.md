@@ -29,7 +29,7 @@ Each word/number in CAT&lt;nip&gt; **MUST** be preceded by a space. The reason h
 
 Take the word “railroad” for example. Without a leading space, the AI interprets “railroad” as two tokens “rail” and “road”. With a leading space, the AI interprets “railroad” as a single token “railroad”.
 
-1. This **GREATLY** enhances accuracy. Synergized with < >, &, and ≡, it turns CAT&lt;nip&gt; into a surprisingly accurate format in both Griffin and Dragon.
+1. This **GREATLY** enhances accuracy. Synergized with `< >`, `&`, and `≡`, it turns CAT&lt;nip&gt; into a surprisingly accurate format in both Griffin and Dragon.
 
 2. Leading spaces can reduce token count, thus freeing up tokens for other information to be sent to the AI.
 
@@ -140,7 +140,7 @@ Altogether `Lily summary:< full name≡ Lily Ellison>` translates to a character
 
 ```
  [ Hermaeus Mora description:< name ≡ Hermaeus Mora/ Herma-Mora/ Hermorah>/< age ≡ unknown>/< genderless>.
-    Hermaeus Mora summ:< Usually referred to as a male, his plane of Oblivion is Apocrypha>.
+    Hermaeus Mora summary:< Usually referred to as a male, his plane of Oblivion is Apocrypha>.
     Hermaeus Mora appearance:< body ≡ tentacles/ many eyes/ floating monster/ wretched abyss/ dark purple vortex>.
     Hermaeus Mora mental:< smart& intelligent& knows all& possessive& manipulative& arrogant& deceiver>.
     Hermaeus Mora occupation:< god of knowledge/ daedric prince of knowledge>.
@@ -149,7 +149,7 @@ Altogether `Lily summary:< full name≡ Lily Ellison>` translates to a character
 ```
 
 ### Locations
-**Added by javaman:** These examples are from my Elder Scrolls scenario. The original CAT&lt;nip&gt; guide doesn't have examples on locations, so I did my own testing, and had great results.
+**Added by javaman:** These examples are from my Elder Scrolls scenario. The original CAT&lt;nip&gt; guide doesn't have examples on locations, so I did my own testing, and had great results. More solid tests are being done, and I'll keep this doc updated with their results. So far, I have defined about 30 WIs using this format, and they've been working great.
 
 ```
 [ Whiterun description:< city state in eastern skyrim>/< hold≡ Whiterun>/< kingdom≡ eastern skyrim>.
