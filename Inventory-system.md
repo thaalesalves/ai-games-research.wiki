@@ -11,10 +11,13 @@ Feel free to fork my repo and modify it to your needs. You can change the WI for
 This is a list of commands that are available in the script. Note that the commands are case sensitive, so type them as you see them here. Item name is not case sensitive, though. It will always save items in your inventory in lower case.
 
 * `/invCheck`: checks what's inside your inventory. Also outputs what's equipped at the moment.
-* `/invAdd <item-name> <number>`: if empty, `number` defaults to 1. Adds a new item to your inventory.
-* `/invRemove <item-name> <number>`: if empty, `number` defaults to 1. Removes an item from your inventory.
-* `/invEquip <item-name>`: equips an item if you have at least one instance of it in your inventory.
-* `/invDebugWi`: reloads player WI and fixes it with the current inventory and equipped items. Use this command if you run into issues with the player WI not being found (or `undefined`).
+* `/invAdd <item name> <number>`: if empty, `number` defaults to 1. Adds a new item to your inventory.
+* `/invRemove <item name> <number>`: if empty, `number` defaults to 1. Removes an item from your inventory.
+* `/invEquip <item name>`: equips an item if you have at least one instance of it in your inventory.
+* `/invDebug`: reloads player WI and fixes it with the current inventory and equipped items. Use this command if you run into issues with the player WI not being found (or `undefined`).
+* `/scenarioHelp`: prints the list of available commands.
+* `/scenarioHelp <command>`: prints usage and instructions to the supplied command.
+* `/invMechanics <enable or disable>`: enables or disables inventory mechanics
 
 ### Usage with examples
 Adding an iron sword to the inventory
@@ -49,6 +52,20 @@ Debugging inventory
 ```
 /invDebugWi
 > Your inventory and player WI have been debugged. New player WI saved at index 52
+```
+
+Specific command reference
+```
+/scenarioHelp
+Example: /invAdd <object name> <quantity>
+Adds objects to the player's inventory
+```
+
+Toggle inventory mechanics
+```
+/invMechanics
+Example: /invMechanics enable
+Toggles inventory mechanics
 ```
 
 ## Technical documentation
