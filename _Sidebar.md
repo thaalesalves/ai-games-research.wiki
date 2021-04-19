@@ -3,4 +3,4 @@
   * Character sheet framework
   * Command handler framework
 * World Info research
-  * [CAT<nip> World Info format guide](CAT-nip--SFW-guide-by-Covalent-and-Curious-Nekomimi)
+  * [CAT&lt;nip&gt; World Info format guide](CAT-nip--SFW-guide-by-Covalent-and-Curious-Nekomimi)
